@@ -1,0 +1,122 @@
+cas de base : cap x2, h uniforme = 0
+fenetre 72h : 27742 transactions, 1,141,392 m3
+ouvertures OBSERVEES : 101 (site,quart) sur 150, par quart : [1, 17, 21, 20, 21, 21]
+regle statique plus-proche : 47.4% du volume observ? au meme depot
+
+   f x statut        obj $ % ouv (j,q) % vol meme depot  ouverts q0..q5
+   0.3      0    1,044,602       76.0%            46.9% 1/20/21/21/21/21
+     1      0    1,108,145       70.7%            45.2% 1/19/20/20/20/19
+     3      0    1,274,484       68.0%            43.5% 1/12/20/19/20/19
+    10      0    1,657,505       54.0%            30.6% 1/10/15/14/15/13
+    30      1    2,281,639       51.3%            27.6% 1/7/13/13/13/11
+   100      1    3,930,631       48.7%            18.2% 1/7/13/12/12/11
+
+MEILLEUR f x 0.3 (cap x2) : le modele reproduit 76.0% des 150 choix d'ouverture (site,quart) observes, et 46.9% du volume est envoy? au meme depot que la realite
+objectif ? ce f : 1,044,602 $ ; ouverts par quart : [1, 20, 21, 21, 21, 21]
+detail base f x1 cap x2 (sites ouverts, volume, % cap) :
+  q0 : demande       956 m3, 1 sites ouverts
+    Lausanne (MTN)                   Chute_Egout        956 m3 (  5.0 % cap)
+  q1 : demande   129,458 m3, 19 sites ouverts
+    St-Michel - Robert (VSP)         Carriere        17,727 m3 ( 28.4 % cap)
+    Iberville (PMR)                  Chute_Egout     15,974 m3 ( 83.2 % cap)
+    Langelier (SLE)                  Entassement     14,575 m3 ( 26.4 % cap)
+    Armand-Chaput (RDP)              Entassement     12,164 m3 ( 22.0 % cap)
+    Turcot (CDN)                     Chute_Egout     10,930 m3 ( 56.9 % cap)
+    Sauve (AHU)                      Chute_Egout      9,059 m3 ( 47.2 % cap)
+    Jules-Poitras 1 (AHU)            Chute_Egout      7,872 m3 ( 41.0 % cap)
+    Lausanne (MTN)                   Chute_Egout      7,792 m3 ( 40.6 % cap)
+    Ray-Lawson (ANJ)                 Entassement      6,375 m3 ( 11.5 % cap)
+    Lafarge (sud) (MHM)              Entassement      5,854 m3 ( 10.6 % cap)
+    Saint-Pierre (LAC)               Chute_Egout      4,854 m3 ( 25.3 % cap)
+    Sartelon (SLA)                   Entassement      3,469 m3 (  6.3 % cap)
+    46 ieme (LAC)                    Entassement      3,202 m3 (  5.8 % cap)
+    Verdun (VER)                     Chute_Egout      2,551 m3 ( 13.3 % cap)
+    Riverside (VMA)                  Chute_Egout      1,793 m3 (  9.3 % cap)
+    Millen (AHU)                     Chute_Egout      1,759 m3 (  9.2 % cap)
+    Fullum (VMA)                     Chute_Egout      1,737 m3 (  9.0 % cap)
+    De la Salle (MHM)                Chute_Egout      1,117 m3 (  5.8 % cap)
+    Chateau Pierrefonds (PRF)        Entassement        654 m3 (  1.2 % cap)
+  q2 : demande   275,626 m3, 20 sites ouverts
+    St-Michel - Robert (VSP)         Carriere        28,522 m3 ( 45.7 % cap)
+    Armand-Chaput (RDP)              Entassement     21,891 m3 ( 39.7 % cap)
+    Langelier (SLE)                  Entassement     21,325 m3 ( 38.6 % cap)
+    Lafarge (sud) (MHM)              Entassement     20,064 m3 ( 36.3 % cap)
+    Jules-Poitras 1 (AHU)            Chute_Egout     17,991 m3 ( 93.7 % cap)
+    Iberville (PMR)                  Chute_Egout     17,574 m3 ( 91.5 % cap)
+    Turcot (CDN)                     Chute_Egout     17,103 m3 ( 89.1 % cap)
+    Verdun (VER)                     Chute_Egout     16,670 m3 ( 86.8 % cap)
+    Lausanne (MTN)                   Chute_Egout     16,215 m3 ( 84.5 % cap)
+    Ray-Lawson (ANJ)                 Entassement     15,836 m3 ( 28.7 % cap)
+    Angrignon (LAS)                  Entassement     15,626 m3 ( 28.3 % cap)
+    Sauve (AHU)                      Chute_Egout     12,357 m3 ( 64.4 % cap)
+    Saint-Pierre (LAC)               Chute_Egout      9,972 m3 ( 51.9 % cap)
+    Sartelon (SLA)                   Entassement      9,224 m3 ( 16.7 % cap)
+    46 ieme (LAC)                    Entassement      8,092 m3 ( 14.7 % cap)
+    Fullum (VMA)                     Chute_Egout      7,853 m3 ( 40.9 % cap)
+    Riverside (VMA)                  Chute_Egout      6,326 m3 ( 33.0 % cap)
+    Millen (AHU)                     Chute_Egout      4,709 m3 ( 24.5 % cap)
+    De la Salle (MHM)                Chute_Egout      4,337 m3 ( 22.6 % cap)
+    Chateau Pierrefonds (PRF)        Entassement      3,938 m3 (  7.1 % cap)
+  q3 : demande   252,450 m3, 20 sites ouverts
+    St-Michel - Robert (VSP)         Carriere        25,370 m3 ( 40.7 % cap)
+    Lafarge (sud) (MHM)              Entassement     21,772 m3 ( 39.4 % cap)
+    Langelier (SLE)                  Entassement     21,183 m3 ( 38.4 % cap)
+    Armand-Chaput (RDP)              Entassement     20,114 m3 ( 36.4 % cap)
+    Iberville (PMR)                  Chute_Egout     19,142 m3 ( 99.7 % cap)
+    Angrignon (LAS)                  Entassement     16,898 m3 ( 30.6 % cap)
+    Jules-Poitras 1 (AHU)            Chute_Egout     15,541 m3 ( 80.9 % cap)
+    Turcot (CDN)                     Chute_Egout     13,369 m3 ( 69.6 % cap)
+    Verdun (VER)                     Chute_Egout     13,129 m3 ( 68.4 % cap)
+    Lausanne (MTN)                   Chute_Egout     12,486 m3 ( 65.0 % cap)
+    Sartelon (SLA)                   Entassement     10,696 m3 ( 19.4 % cap)
+    Sauve (AHU)                      Chute_Egout     10,492 m3 ( 54.6 % cap)
+    Riverside (VMA)                  Chute_Egout      9,663 m3 ( 50.3 % cap)
+    Saint-Pierre (LAC)               Chute_Egout      8,892 m3 ( 46.3 % cap)
+    46 ieme (LAC)                    Entassement      8,621 m3 ( 15.6 % cap)
+    Ray-Lawson (ANJ)                 Entassement      8,044 m3 ( 14.6 % cap)
+    Fullum (VMA)                     Chute_Egout      6,461 m3 ( 33.7 % cap)
+    De la Salle (MHM)                Chute_Egout      4,283 m3 ( 22.3 % cap)
+    Millen (AHU)                     Chute_Egout      4,207 m3 ( 21.9 % cap)
+    Chateau Pierrefonds (PRF)        Entassement      2,085 m3 (  3.8 % cap)
+  q4 : demande   255,917 m3, 20 sites ouverts
+    St-Michel - Robert (VSP)         Carriere        28,527 m3 ( 45.7 % cap)
+    Langelier (SLE)                  Entassement     19,338 m3 ( 35.0 % cap)
+    Iberville (PMR)                  Chute_Egout     19,007 m3 ( 99.0 % cap)
+    Armand-Chaput (RDP)              Entassement     18,470 m3 ( 33.5 % cap)
+    Lafarge (sud) (MHM)              Entassement     17,416 m3 ( 31.6 % cap)
+    Angrignon (LAS)                  Entassement     15,710 m3 ( 28.5 % cap)
+    Verdun (VER)                     Chute_Egout     15,673 m3 ( 81.6 % cap)
+    Turcot (CDN)                     Chute_Egout     15,413 m3 ( 80.3 % cap)
+    Jules-Poitras 1 (AHU)            Chute_Egout     15,099 m3 ( 78.6 % cap)
+    Lausanne (MTN)                   Chute_Egout     14,751 m3 ( 76.8 % cap)
+    Ray-Lawson (ANJ)                 Entassement     13,066 m3 ( 23.7 % cap)
+    Sauve (AHU)                      Chute_Egout     11,998 m3 ( 62.5 % cap)
+    Saint-Pierre (LAC)               Chute_Egout      9,951 m3 ( 51.8 % cap)
+    Riverside (VMA)                  Chute_Egout      8,879 m3 ( 46.2 % cap)
+    Sartelon (SLA)                   Entassement      8,353 m3 ( 15.1 % cap)
+    46 ieme (LAC)                    Entassement      7,052 m3 ( 12.8 % cap)
+    Fullum (VMA)                     Chute_Egout      6,988 m3 ( 36.4 % cap)
+    Millen (AHU)                     Chute_Egout      5,043 m3 ( 26.3 % cap)
+    De la Salle (MHM)                Chute_Egout      2,829 m3 ( 14.7 % cap)
+    Chateau Pierrefonds (PRF)        Entassement      2,352 m3 (  4.3 % cap)
+  q5 : demande   226,985 m3, 19 sites ouverts
+    St-Michel - Robert (VSP)         Carriere        23,764 m3 ( 38.1 % cap)
+    Lafarge (sud) (MHM)              Entassement     22,110 m3 ( 40.1 % cap)
+    Armand-Chaput (RDP)              Entassement     20,987 m3 ( 38.0 % cap)
+    Iberville (PMR)                  Chute_Egout     18,230 m3 ( 94.9 % cap)
+    Langelier (SLE)                  Entassement     16,220 m3 ( 29.4 % cap)
+    Jules-Poitras 1 (AHU)            Chute_Egout     14,679 m3 ( 76.5 % cap)
+    Angrignon (LAS)                  Entassement     13,853 m3 ( 25.1 % cap)
+    Turcot (CDN)                     Chute_Egout     13,145 m3 ( 68.5 % cap)
+    Saint-Pierre (LAC)               Chute_Egout     13,022 m3 ( 67.8 % cap)
+    Lausanne (MTN)                   Chute_Egout     11,524 m3 ( 60.0 % cap)
+    Verdun (VER)                     Chute_Egout     10,074 m3 ( 52.5 % cap)
+    Sartelon (SLA)                   Entassement      9,070 m3 ( 16.4 % cap)
+    Riverside (VMA)                  Chute_Egout      8,834 m3 ( 46.0 % cap)
+    Sauve (AHU)                      Chute_Egout      8,792 m3 ( 45.8 % cap)
+    Ray-Lawson (ANJ)                 Entassement      8,449 m3 ( 15.3 % cap)
+    Fullum (VMA)                     Chute_Egout      5,712 m3 ( 29.8 % cap)
+    Millen (AHU)                     Chute_Egout      4,307 m3 ( 22.4 % cap)
+    De la Salle (MHM)                Chute_Egout      2,301 m3 ( 12.0 % cap)
+    Chateau Pierrefonds (PRF)        Entassement      1,911 m3 (  3.5 % cap)
+EXIT=0

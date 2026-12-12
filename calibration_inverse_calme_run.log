@@ -1,0 +1,16 @@
+=== fenetre CALME (3-5 mars 2026) : 2026-03-03 00:00:00 -> 2026-03-06 00:00:00 ===
+  1173 transactions, 43,884 m3, 24 secteurs
+  ouvertures observees : 26/150 (site,quart), fermetures : 124, par quart ouverts : [12, 6, 3, 3, 1, 1]
+  regle simple 'tout ouvrir         ' : accord  17.3 %, fermetures   0.0 %, ouvertures 100.0 %, score balance  50.0 %
+  regle simple 'tout ouvrir sauf q0 ' : accord  18.0 %, fermetures  10.5 %, ouvertures  53.8 %, score balance  32.2 %
+  regle simple 'tout fermer         ' : accord  82.7 %, fermetures 100.0 %, ouvertures   0.0 %, score balance  50.0 %
+    f x       obj $ accord % fermet. %  ouv. % balance % vol meme depot % ouverts q0..
+    0.3      39,074     85.3      89.5    65.4      77.5             46.5 12/7/5/4/1/1
+      1      49,876     83.3      90.3    50.0      70.2             24.6  9/6/4/4/1/1
+      3      71,507     80.7      91.9    26.9      59.4             13.9  6/3/4/2/1/1
+     10     103,140     79.3      92.7    15.4      54.1              5.9  4/3/2/2/1/1
+     30     170,548     79.3      93.5    11.5      52.5              5.6  3/2/2/2/1/1
+    100     401,548     79.3      93.5    11.5      52.5              5.6  3/2/2/2/1/1
+  MEILLEUR (fermetures) f x 30 : 93.5 % des fermetures observees detectees, accord global 79.3 %, ouvertures 11.5 %, volume meme depot 5.6 %, obj 170,548 $, ouverts [3, 2, 2, 2, 1, 1]
+
+EXIT=0
